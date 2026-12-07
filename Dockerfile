@@ -1,4 +1,4 @@
-FROM gradle:9.8.0-jdk21 as builder
+FROM gradle:9.9.3-jdk21 as builder
 COPY . .
 RUN gradle shadowJar
 
